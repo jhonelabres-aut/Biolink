@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Os Meus Links - @jhonelabres</title>
+    
+    <!-- Importação do Font Awesome para os ícones das redes sociais -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- ESTILOS GERAIS E FUNDO --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+            /* Imagem de fundo do ecrã (segundo fundo) */
+            background-image: url('https://i.ibb.co/Qvk7NF2y/6048ba9c662974d9e088a448220e8e55.jpg');
+            background-size: cover;        
+            background-position: center;    
+            background-repeat: no-repeat;  
+            background-attachment: fixed;  
+            
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* --- CARD PRINCIPAL COM VIDRO ESCURECIDO --- */
+        .container {
+            text-align: center;
+            width: 90%;
+            max-width: 400px;
+            padding: 30px 20px;
+            
+            background-color: rgba(0, 0, 0, 0.40); 
+            backdrop-filter: blur(12px); 
+            -webkit-backdrop-filter: blur(12px); 
+            
+            border: 1px solid rgba(255, 255, 255, 0.15); 
+            border-radius: 16px;           
+            box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3); 
+            box-sizing: border-box;
+        }
+
+        /* --- IMAGEM DE PERFIL --- */
+        .perfil-img {
+            width: 90px; 
+            height: 90px;
+            border-radius: 50%; 
+            object-fit: cover; 
+            border: 3px solid #d4c2b0; 
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); 
+        }
+
+        /* --- TEXTOS EM BEGE MÉDIO --- */
+        .nome {
+            font-size: 1.4rem;
+            color: #d4c2b0; 
+            margin: 15px 0 5px 0;
+            font-weight: 700;
+            text-shadow: 0px 1px 3px rgba(0, 0, 0, 0.5); 
+        }
+
+        .biografia {
+            font-size: 0.95rem; 
+            color: #d4c2b0; 
+            margin-bottom: 30px;
+            font-weight: 500;
+            line-height: 1.4; 
+        }
+
+        /* --- BOTÕES DE LINKS --- */
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px; 
+        }
+
+        /* Estilo base do botão */
+        .link-botao {
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+            gap: 12px; 
+            text-decoration: none; 
+            padding: 15px 20px; 
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease; 
+        }
+
+        /* Estilo das frases (textos) dentro dos botões */
+        .link-botao span {
+            color: #4a3319; 
+            text-transform: uppercase; 
+            letter-spacing: 0.5px; 
+        }
+
+        /* Estilo dos símbolos (ícones) dentro dos botões */
+        .link-botao i {
+            font-size: 1.3rem; 
+            color: #d4c2b0; 
+        }
+
+        /* Efeito de aproximação do rato */
+        .link-botao:hover {
+            transform: translateY(-3px); 
+            filter: brightness(1.1); 
+        }
+
+        /* --- COR UNIFICADA DOS BOTÕES: DOURADO ESCURO --- */
+        .btn-link {
+            background-color: #96722e; 
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2); 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Secção do Perfil -->
+        <img class="perfil-img" src="https://i.ibb.co/VWH6rWnd/Air-Brush-20260517233643.jpg" alt="Foto de Perfil Oficial @jhonelabres">
+        
+        <!-- Nome do Utilizador -->
+        <h1 class="nome">@jhonelabres</h1>
+        
+        <!-- Frase da Biografia -->
+        <p class="biografia">Seja Uma Marca Pessoal Com Propósito, Autenticidade e Valorização.</p>
+
+        <!-- Secção dos Links Reorganizada -->
+        <div class="links-container">
+            
+            <!-- 1º Botão: Facebook (Comunidade Autênticos) -->
+            <a href="https://facebook.com/" target="_blank" class="link-botao btn-link">
+                <span>Comunidade Autênticos</span>
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <!-- 2º Botão: WhatsApp (Agende sua Consultoria) -->
+            <a href="https://wa.me/message/RULAU22UEFGAD1" target="_blank" class="link-botao btn-link">
+                <span>Agende sua Consultoria</span>
+                <i class="fab fa-whatsapp"></i>
+            </a>
+
+            <!-- ALTERADO: 3º Botão atualizado com o link real do teu Canal do YouTube -->
+            <a href="https://youtube.com/@jhonelabres?si=Zx-fPMOnyTIIrUVC" target="_blank" class="link-botao btn-link">
+                <span>ACADEMIA E.C.O.</span>
+                <i class="fab fa-youtube"></i>
+            </a>
+
+        </div>
+    </div>
+
+</body>
+</html>
